@@ -43,6 +43,6 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Librarian.LocalStorage" Version="11.0.278" />
+        <PackageReference Include="Soenneker.Librarian.LocalStorage" Version="11.0.281" />
     </ItemGroup>
 </Project>
